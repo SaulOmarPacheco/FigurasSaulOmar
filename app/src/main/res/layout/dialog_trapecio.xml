@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="16dp" android:orientation="vertical"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="Trapecio" android:textStyle="bold" android:textSize="18sp"/>
+
+    <EditText android:id="@+id/etBaseMayor" android:hint="Base mayor (B)"
+        android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp"/>
+
+    <EditText android:id="@+id/etBaseMenor" android:hint="Base menor (b)"
+        android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <EditText android:id="@+id/etAlturaTrap" android:hint="Altura (h)"
+        android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <EditText android:id="@+id/etLado1" android:hint="Lado 1 (perímetro)"
+        android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp"/>
+
+    <EditText android:id="@+id/etLado2" android:hint="Lado 2 (perímetro)"
+        android:inputType="numberDecimal" android:layout_width="match_parent" android:layout_height="wrap_content"/>
+
+    <TextView android:id="@+id/tvResultadoTrap" android:layout_width="match_parent"
+        android:layout_height="wrap_content" android:text="" android:layout_marginTop="12dp"/>
+</LinearLayout>
